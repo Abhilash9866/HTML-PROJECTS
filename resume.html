@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Abhilash P - Resume</title>
+
+</head>
+<body>
+
+  <header>
+    <img src="myimage.jpeg" alt="Profile photo" width="120" height="120" class="profile">
+    <div>
+      <h1>Abhilash P</h1>
+      <p class="contact"><strong>Email:</strong> <a href="mailto:abhilash@example.com">abhilash@example.com</a> | <strong>Phone:</strong> +1-555-0123</p>
+      <p><em>Front-end developer • HTML/CSS enthusiast • Accessibility-minded</em></p>
+    </div>
+  </header>
+
+  <hr>
+
+  <section class="section two-col">
+    <div class="left">
+      <h2>Professional Summary</h2>
+      <p>
+        Creative and detail-oriented web developer with 3+ years building responsive, accessible websites. Skilled in
+        semantic HTML, modern CSS, and creating clean, maintainable markup. Passionate about user experience and performance.
+      </p>
+
+      <h2>Skills</h2>
+      <ul>
+        <li>HTML5 (semantic tags, forms, multimedia)</li>
+        <li>CSS3 (flexbox, grid, responsive design)</li>
+        <li>JavaScript (DOM manipulation, fetch API)</li>
+        <li>Version control: Git</li>
+      </ul>
+
+      <h2>Experience</h2>
+      <h3>Front-end Developer — Acme Web Co.</h3>
+      <p><strong>June 2022 — Present</strong></p>
+      <ul>
+        <li>Built responsive landing pages using semantic HTML and accessible forms.</li>
+        <li>Optimized images and media for faster page loads (used proper <code>width/height</code> attributes).</li>
+      </ul>
+
+      <h3>Web Designer — Small Studio</h3>
+      <p><strong>Jan 2020 — May 2022</strong></p>
+      <ul>
+        <li>Designed content-driven pages and interactive prototypes.</li>
+        <li>Worked closely with back-end engineers to integrate templates (relative linking and assets).</li>
+      </ul>
+
+      <h2>Education</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Degree</th>
+            <th>Institution</th>
+            <th>Year</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Bachelor of Science in Computer Science</td>
+            <td>Example University</td>
+            <td>2019</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>Projects</h2>
+      <ol>
+        <li>
+          Portfolio Website — A responsive portfolio demonstrating projects and an embedded resume preview.
+          <br>
+          <a href="https://example.com/portfolio" target="_blank" rel="noopener">Live site (absolute URL)</a>
+        </li>
+        <li>
+          Local Demo — Open the included `Welcome.html` (relative link):
+          <a href="Welcome.html" target="_blank">Welcome page (relative)</a>
+        </li>
+      </ol>
+
+      <h2>Contact form</h2>
+      <form action="/submit-contact" method="post">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Your name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Hi — let's talk about a project"></textarea>
+
+        <button type="submit">Send message</button>
+      </form>
+
+    </div>
+
+    <aside class="right">
+      <h2>Quick Facts</h2>
+      <p><strong>Location:</strong> San Francisco, CA</p>
+      <p><strong>Languages:</strong> English, Hindi</p>
+
+      <h2>Certifications</h2>
+      <ul>
+        <li>Responsive Web Design (FreeCodeCamp)</li>
+        <li>Accessibility Basics (W3C)</li>
+      </ul>
+
+      <h2>Media</h2>
+      <p>Screenshot preview:</p>
+      <img src="myimage.jpeg" alt="Screenshot preview" width="260" height="150">
+
+      <h2>Embedded frame</h2>
+      <p>This iframe shows the `Welcome.html` page (frame example). If `Welcome.html` exists in the same folder it will load below.</p>
+      <iframe src="Welcome.html" width="100%" height="200" title="Welcome preview"></iframe>
+
+    </aside>
+  </section>
+
+  <hr>
+
+  <footer>
+    <p>Download this resume as HTML and open in your browser. Last updated: <time datetime="2025-10-22">22 Oct 2025</time>.</p>
+    <p>External profile: <a href="https://github.com/abhilash" target="_blank" rel="noopener">GitHub</a></p>
+  </footer>
+
+</body>
+</html>
